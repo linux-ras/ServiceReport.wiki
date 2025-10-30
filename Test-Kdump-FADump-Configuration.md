@@ -14,7 +14,7 @@ Based on which kernel crash dumping mechanism is configured in the system, the a
 
 Note: since the dump-target may contain memory dump of old kernel crash hence carefully see the timestamp of every memory dump and then decide whether the recent kernel crash was able to generate the memory dump or not.
 
-![](https://github.com/linux-ras/ServiceReport/blob/add-gifs/doc/gifs/trigger-dump.gif)
+![Diagram](.images/trigger-dump.gif)
 
 If the system failed to generate the memory dump (vmcore) file then report this issue on our Github page.
 

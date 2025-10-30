@@ -27,4 +27,4 @@ $ servicereport -p package kdump
 
 In the above example, ServiceReport is restricted to run only two plugins (package and kdump) although three plugins were applicable. To see the selective execution feature in action follow the GIF given below.
 
-![](https://github.com/linux-ras/ServiceReport/blob/add-gifs/doc/gifs/plugin-option.gif)
+![Diagram](.images/plugin-option.gif)
