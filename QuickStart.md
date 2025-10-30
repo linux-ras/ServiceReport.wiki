@@ -40,8 +40,7 @@ $ servicereport -v -r
 ```
 Repair mode collects the details of all the configuration checks performed during the validation phase and tries to fix the incorrect configurations. If the tool succeeds in fixing the configuration then it updates the validation status to PASS and adds "Auto Fixed" tag next to the validation status. In case if the tool fails to fix the configuration it adds "Unable to Fix" tag next to validation status.
 
-![](https://github.com/linux-ras/ServiceReport/blob/add-gifs/doc/gifs/basic-commands.gif)
-
+![Diagram](.images/basic-commands.gif)
 
 #### Note:
 There are some critical FFDC configurations which are partially auto-fixable. User action is required to fix such configuration issues. Please visit [User Action on Repair](https://github.com/linux-ras/ServiceReport/wiki/User-Action-on-Repair) page to know more.
