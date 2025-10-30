@@ -3,5 +3,6 @@
   - [QuickStart](QuickStart)
   - [User Action on Repair](User-Action-on-Repair)
   - [Selective Plugin Execution](Selective-Plugin-Execution)
+  - [Spyre Setup](Spyre-Setup)
   - [Test Kdump/FADump Configuration](Test-Kdump-FADump-Configuration)
   - [ServiceReport Demo](ServiceReport-Demo)

@@ -51,4 +51,5 @@ $ make install
 * [QuickStart](https://github.com/linux-ras/ServiceReport/wiki/QuickStart)
 * [User Action on Repair](https://github.com/linux-ras/ServiceReport/wiki/User-Action-on-Repair)
 * [Selective Plugin Execution](https://github.com/linux-ras/ServiceReport/wiki/Selective-Plugin-Execution)
+* [Spyre Setup](https://github.com/linux-ras/ServiceReport/wiki/Selective-Plugin-Execution)
 * [Test Kdump/FADump Configuration](https://github.com/linux-ras/ServiceReport/wiki/Test-Kdump-FADump-Configuration)
